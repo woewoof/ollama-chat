@@ -1,0 +1,1 @@
+"""Lógica de negocio: comunicación con APIs, modelos, persistencia."""
